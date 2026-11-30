@@ -1,12 +1,12 @@
 {
   "l1ac906": {
     "met": false,
-    "reason": "The page shows bitcoin at 36.07501 ETH and provides no Ethereum price above $100.",
-    "lastChecked": "2026-11-29T12:17:21.754Z"
+    "reason": "The page shows an “eth” value of 36.087925, which is not above $100.",
+    "lastChecked": "2026-11-30T14:06:02.090Z"
   },
   "iwaar0e": {
     "met": true,
-    "reason": "Found 59028 on page, goal requires 50",
-    "lastChecked": "2026-11-29T12:17:24.334Z"
+    "reason": "Found 59049 on page, goal requires 50",
+    "lastChecked": "2026-11-30T14:06:04.565Z"
   }
 }
