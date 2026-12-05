@@ -1,12 +1,12 @@
 {
   "l1ac906": {
     "met": false,
-    "reason": "The page shows bitcoin at 32.773626 ETH and does not provide Ethereum’s price in dollars.",
-    "lastChecked": "2026-12-04T04:38:28.099Z"
+    "reason": "The page shows Bitcoin’s price in ETH but does not provide Ethereum’s price in dollars.",
+    "lastChecked": "2026-12-05T12:20:48.057Z"
   },
   "iwaar0e": {
     "met": true,
-    "reason": "Found 51937 on page, goal requires 50",
-    "lastChecked": "2026-12-04T04:38:30.686Z"
+    "reason": "Found 42735 on page, goal requires 50",
+    "lastChecked": "2026-12-05T12:20:50.455Z"
   }
 }
