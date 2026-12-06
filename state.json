@@ -1,12 +1,12 @@
 {
   "l1ac906": {
     "met": false,
-    "reason": "The page shows Bitcoin’s price in ETH but does not provide Ethereum’s price in dollars.",
-    "lastChecked": "2026-12-05T12:20:48.057Z"
+    "reason": "The page shows an ETH value of 32.076738, which is below $100.",
+    "lastChecked": "2026-12-06T12:18:09.146Z"
   },
   "iwaar0e": {
     "met": true,
-    "reason": "Found 42735 on page, goal requires 50",
-    "lastChecked": "2026-12-05T12:20:50.455Z"
+    "reason": "Found 45105 on page, goal requires 50",
+    "lastChecked": "2026-12-06T12:18:11.625Z"
   }
 }
