@@ -1,12 +1,12 @@
 {
   "l1ac906": {
     "met": false,
-    "reason": "The page shows an ETH value of 32.692992, which is below $100.",
-    "lastChecked": "2026-12-12T18:39:32.653Z"
+    "reason": "The page shows an “eth” value of 32.454715, which is below $100.",
+    "lastChecked": "2026-12-13T18:07:49.991Z"
   },
   "iwaar0e": {
     "met": true,
-    "reason": "Found 47695 on page, goal requires 50",
-    "lastChecked": "2026-12-12T18:39:35.129Z"
+    "reason": "Found 47917 on page, goal requires 50",
+    "lastChecked": "2026-12-13T18:07:52.582Z"
   }
 }
