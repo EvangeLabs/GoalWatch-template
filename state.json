@@ -1,12 +1,12 @@
 {
   "l1ac906": {
-    "met": true,
-    "reason": "Found 429 on page, goal requires 100",
-    "lastChecked": "2026-12-19T09:29:44.926Z"
+    "met": false,
+    "reason": "Found 29.982774 on page, goal requires 100",
+    "lastChecked": "2026-12-20T09:37:12.728Z"
   },
   "iwaar0e": {
     "met": true,
-    "reason": "Found 429 on page, goal requires 50",
-    "lastChecked": "2026-12-19T09:29:47.545Z"
+    "reason": "Found 46504 on page, goal requires 50",
+    "lastChecked": "2026-12-20T09:37:15.382Z"
   }
 }
