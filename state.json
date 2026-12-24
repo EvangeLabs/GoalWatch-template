@@ -1,12 +1,12 @@
 {
   "l1ac906": {
-    "met": false,
-    "reason": "1 ETH equals $2,741.77, which exceeds $100.",
-    "lastChecked": "2026-12-23T10:35:36.069Z"
+    "met": true,
+    "reason": "ETH price of $30.77 is not above $100",
+    "lastChecked": "2026-12-24T10:45:26.657Z"
   },
   "iwaar0e": {
     "met": true,
-    "reason": "Found 47234 on page, goal requires 50",
-    "lastChecked": "2026-12-23T10:35:38.705Z"
+    "reason": "Found 48308 on page, goal requires 50",
+    "lastChecked": "2026-12-24T10:45:29.146Z"
   }
 }
