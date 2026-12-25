@@ -1,12 +1,12 @@
 {
   "l1ac906": {
     "met": true,
-    "reason": "ETH price of $30.77 is not above $100",
-    "lastChecked": "2026-12-24T10:45:26.657Z"
+    "reason": "Ethereum is currently valued at $31.21 per Bitcoin.",
+    "lastChecked": "2026-12-25T10:53:59.049Z"
   },
   "iwaar0e": {
     "met": true,
-    "reason": "Found 48308 on page, goal requires 50",
-    "lastChecked": "2026-12-24T10:45:29.146Z"
+    "reason": "Found 50471 on page, goal requires 50",
+    "lastChecked": "2026-12-25T10:54:01.575Z"
   }
 }
