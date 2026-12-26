@@ -1,12 +1,12 @@
 {
   "l1ac906": {
-    "met": true,
-    "reason": "Ethereum is currently valued at $31.21 per Bitcoin.",
-    "lastChecked": "2026-12-25T10:53:59.049Z"
+    "met": false,
+    "reason": "Found 31.276562 on page, goal requires 100",
+    "lastChecked": "2026-12-26T10:25:32.087Z"
   },
   "iwaar0e": {
     "met": true,
-    "reason": "Found 50471 on page, goal requires 50",
-    "lastChecked": "2026-12-25T10:54:01.575Z"
+    "reason": "Found 48901 on page, goal requires 50",
+    "lastChecked": "2026-12-26T10:25:34.769Z"
   }
 }
