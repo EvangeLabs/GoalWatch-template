@@ -1,12 +1,12 @@
 {
   "l1ac906": {
     "met": false,
-    "reason": "Found 31.276562 on page, goal requires 100",
-    "lastChecked": "2026-12-26T10:25:32.087Z"
+    "reason": "Bitcoin to ETH ratio indicates $2,611 ETH price, well below the $100 threshold.",
+    "lastChecked": "2026-12-27T10:34:59.400Z"
   },
   "iwaar0e": {
     "met": true,
-    "reason": "Found 48901 on page, goal requires 50",
-    "lastChecked": "2026-12-26T10:25:34.769Z"
+    "reason": "Found 49784 on page, goal requires 50",
+    "lastChecked": "2026-12-27T10:35:01.897Z"
   }
 }
