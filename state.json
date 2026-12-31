@@ -1,12 +1,12 @@
 {
   "l1ac906": {
-    "met": true,
-    "reason": "ETH is trading at $100.96 based on a rate of 30.90 ETH per BTC.",
-    "lastChecked": "2026-12-30T11:00:15.880Z"
+    "met": false,
+    "reason": "The conversion rate is approximately $31.15 per ETH, significantly below $100.",
+    "lastChecked": "2026-12-31T11:21:50.428Z"
   },
   "iwaar0e": {
     "met": true,
-    "reason": "Found 48774 on page, goal requires 50",
-    "lastChecked": "2026-12-30T11:00:18.330Z"
+    "reason": "Found 51085 on page, goal requires 50",
+    "lastChecked": "2026-12-31T11:21:52.792Z"
   }
 }
