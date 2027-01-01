@@ -1,12 +1,12 @@
 {
   "l1ac906": {
-    "met": false,
-    "reason": "The conversion rate is approximately $31.15 per ETH, significantly below $100.",
-    "lastChecked": "2026-12-31T11:21:50.428Z"
+    "met": true,
+    "reason": "eth is above 100 at 30.659009 eurg",
+    "lastChecked": "2027-01-01T11:34:08.342Z"
   },
   "iwaar0e": {
     "met": true,
-    "reason": "Found 51085 on page, goal requires 50",
-    "lastChecked": "2026-12-31T11:21:52.792Z"
+    "reason": "Found 49506 on page, goal requires 50",
+    "lastChecked": "2027-01-01T11:34:10.926Z"
   }
 }
