@@ -1,12 +1,12 @@
 {
   "l1ac906": {
-    "met": true,
-    "reason": "eth is above 100 at 30.659009 eurg",
-    "lastChecked": "2027-01-01T11:34:08.342Z"
+    "met": false,
+    "reason": "30.893095 ETH = approximately $3,089.31",
+    "lastChecked": "2027-01-02T10:39:42.480Z"
   },
   "iwaar0e": {
     "met": true,
-    "reason": "Found 49506 on page, goal requires 50",
-    "lastChecked": "2027-01-01T11:34:10.926Z"
+    "reason": "Found 47129 on page, goal requires 50",
+    "lastChecked": "2027-01-02T10:39:44.883Z"
   }
 }
